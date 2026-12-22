@@ -59,7 +59,7 @@ When reporting a bug, include:
 
 Official versions and their release notes are published through this repository.
 
-TODO's in-app update checking is being developed so users will eventually be able to discover and install updates directly from the application.
+TODO includes automatic update checking and allows users to discover and install new releases directly from the application.
 
 ## Project Status
 
