@@ -1,6 +1,4 @@
-
 # TODO
-
 ### A focused daily task tracker for Windows.
 
 TODO helps you build consistency by keeping recurring tasks visible, recording daily progress, and showing how your activity develops over time.
@@ -11,8 +9,10 @@ Rather than simply giving you a checklist, TODO helps you maintain a history of 
 
 - **Checkbox Tasks:** Track whether you completed a task each day.
 - **Value Tasks:** Record numerical progress such as hours, pages, distance, or other measurable activities.
-- **Progress Tracking:** View completion history, current streaks, best streaks, and overall statistics.
+- **Value Task Targets:** Set independent daily, weekly, monthly, and yearly goals for Value Tasks.
+- **Progress Tracking:** View completion history, current streaks, best streaks, and target completion statistics.
 - **Activity Charts:** Explore numerical progress over daily, weekly, monthly, and yearly timescales.
+- **Task Reminders:** Receive Windows notifications for scheduled reminders, even when TODO is closed. Snooze or dismiss reminders.
 - **Task Details:** Give tasks descriptions and start dates.
 - **Compact Mode:** Keep a small task window visible on your desktop for quick daily updates.
 - **Light and Dark Themes:** Choose the appearance you prefer.
@@ -20,20 +20,21 @@ Rather than simply giving you a checklist, TODO helps you maintain a history of 
 
 ## Download
 
-**[Download the latest TODO release](https://github.com/ELOIDXD/TODO-Releases/releases/latest)**
+[Download the latest TODO release](https://github.com/ELOIDXD/TODO-Releases/releases/latest)
 
 Available installation options:
 
 - **Setup.exe:** Recommended for most Windows users.
 - **MSI:** Alternative Windows Installer package.
+- **Portable ZIP:** Run TODO without using the standard installer.
 
-Download the installer from the latest release page. You do not need to download the individual Velopack update packages.
+You do not need to download the individual Velopack update packages. TODO handles its own updates.
 
 ## System Requirements
 
 - 64-bit Windows.
 - Windows 10, build 19041 or later, or compatible newer Windows versions.
-- The installer is configured to handle the required .NET Desktop Runtime.
+- The installer handles the required .NET Desktop Runtime.
 
 ## Your Data
 
@@ -48,12 +49,13 @@ Found a problem or have an idea for improving TODO?
 Please report it through [GitHub Issues](https://github.com/ELOIDXD/TODO-Releases/issues).
 
 When reporting a bug, include:
+
 - Your TODO version.
 - Your Windows version.
 - What you were doing when the issue occurred.
 - The steps needed to reproduce it.
 
-**Please do not upload your personal task database, backup files, passwords, or other private information.**
+Please do not upload your personal task database, backup files, passwords, or other private information.
 
 ## Updates
 
@@ -63,4 +65,6 @@ TODO includes automatic update checking and allows users to discover and install
 
 ## Project Status
 
-TODO is currently in pre-1.0 development. New features, improvements, and fixes are still being developed.
+**TODO 1.0.0 is the first stable release.**
+
+Future releases will focus on improvements, fixes, and continued development while preserving existing user data.
